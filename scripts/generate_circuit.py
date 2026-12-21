@@ -108,7 +108,7 @@ def main():
         for y in range(25, HEIGHT, 25):
             d.line((0, y, WIDTH, y), fill=(8, 23, 36, 255), width=1)
 
-        d.text((42, 28), "SHANID // LIVING CIRCUIT", font=title_font, fill=CYAN)
+        d.text((42, 28), "SHANID", font=title_font, fill=CYAN)
         d.text((44, 64), "REPOSITORY NETWORK  •  LIVE PROJECT MAP", font=small_font, fill=(120, 165, 185))
         d.text((WIDTH-265, 34), f"NODES: {len(repos):02d}  /  SIGNAL: ACTIVE", font=small_font, fill=MINT)
 
